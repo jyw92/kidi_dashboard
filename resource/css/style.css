@@ -1,0 +1,1096 @@
+@charset "UTF-8";
+/* -------------------------------------------------------------------------- */
+/*                                   result                                   */
+/* -------------------------------------------------------------------------- */
+/*    .a11y-hidden {
+/*        overflow: hidden;
+/*        position: absolute;
+/*        clip: rect(0, 0, 0, 0);
+/*        clip-path: circle(0);
+/*        width: 1px;
+/*        height: 1px;
+/*        margin: -1px;
+/*        border: 0;
+/*        padding: 0;
+/*        white-space: nowrap;
+/*    }
+/*    .a11y-hidden--focus:focus {
+/*        overflow: visible;
+/*        position: static;
+/*        clip: auto;
+/*        width: auto;
+/*        height: auto;
+/*        margin: 0;
+/*        white-space: normal;
+/*    } 
+/* -------------------------------------------------------------------------- */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+
+   v2.0 | 20110126
+
+   License: none (public domain)
+
+*/
+*, *::after, *::before {
+  box-sizing: border-box;
+  outline: none;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+
+   ========================================================================== */
+/**
+
+ * 1. Correct the line height in all browsers.
+
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+
+   ========================================================================== */
+/**
+
+ * Remove the margin in all browsers.
+
+ */
+body {
+  margin: 0;
+}
+
+/**
+
+ * Render the `main` element consistently in IE.
+
+ */
+main {
+  display: block;
+}
+
+/**
+
+ * Correct the font size and margin on `h1` elements within `section` and
+
+ * `article` contexts in Chrome, Firefox, and Safari.
+
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+
+   ========================================================================== */
+/**
+
+ * 1. Add the correct box sizing in Firefox.
+
+ * 2. Show the overflow in Edge and IE.
+
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+
+ * 2. Correct the odd `em` font sizing in all browsers.
+
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+
+   ========================================================================== */
+/**
+
+ * Remove the gray background on active links in IE 10.
+
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+
+ * 1. Remove the bottom border in Chrome 57-
+
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+
+ * Add the correct font weight in Chrome, Edge, and Safari.
+
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+
+ * 2. Correct the odd `em` font sizing in all browsers.
+
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+
+ * Add the correct font size in all browsers.
+
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+
+ * Prevent `sub` and `sup` elements from affecting the line height in
+
+ * all browsers.
+
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+
+   ========================================================================== */
+/**
+
+ * Remove the border on images inside links in IE 10.
+
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+
+   ========================================================================== */
+/**
+
+ * 1. Change the font styles in all browsers.
+
+ * 2. Remove the margin in Firefox and Safari.
+
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+
+ * Show the overflow in IE.
+
+ * 1. Show the overflow in Edge.
+
+ */
+button,
+input {
+  /* 1 */
+  overflow: visible;
+}
+
+/**
+
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+
+ * 1. Remove the inheritance of text transform in Firefox.
+
+ */
+button,
+select {
+  /* 1 */
+  text-transform: none;
+}
+
+/**
+
+ * Correct the inability to style clickable types in iOS and Safari.
+
+ */
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+  -webkit-appearance: button;
+}
+
+/**
+
+ * Remove the inner border and padding in Firefox.
+
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+
+ * Restore the focus styles unset by the previous rule.
+
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+
+ * Correct the padding in Firefox.
+
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+
+ * 1. Correct the text wrapping in Edge and IE.
+
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+
+ * 3. Remove the padding so developers are not caught out when they zero out
+
+ *    `fieldset` elements in all browsers.
+
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+
+ * Remove the default vertical scrollbar in IE 10+.
+
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+
+ * 1. Add the correct box sizing in IE 10.
+
+ * 2. Remove the padding in IE 10.
+
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+
+ * 1. Correct the odd appearance in Chrome and Safari.
+
+ * 2. Correct the outline style in Safari.
+
+ */
+[type=search] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+
+ * Remove the inner padding in Chrome and Safari on macOS.
+
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+
+ * 2. Change font properties to `inherit` in Safari.
+
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+
+   ========================================================================== */
+/*
+
+ * Add the correct display in Edge, IE 10+, and Firefox.
+
+ */
+details {
+  display: block;
+}
+
+/*
+
+ * Add the correct display in all browsers.
+
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+
+   ========================================================================== */
+/**
+
+ * Add the correct display in IE 10+.
+
+ */
+template {
+  display: none;
+}
+
+/**
+
+ * Add the correct display in IE 10.
+
+ */
+[hidden] {
+  display: none;
+}
+
+.grid--type__content {
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  height: inherit;
+}
+.grid--type__content .grid--type__item {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  height: inherit;
+}
+.grid--type__content .grid--type__item__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+  background: linear-gradient(90deg, #161B21 0%, #3E4145 100%);
+  height: 8rem;
+  color: #ffffff;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  line-height: 2.4rem;
+}
+.grid--type__content .grid--type__item__content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(var(--index, 3), 1fr);
+  gap: 3rem;
+}
+.grid--type__content .grid--type__item__content__number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #EDEBE6;
+  border-radius: 2rem;
+  gap: 1rem;
+}
+.grid--type__content .grid--type__item__content__number.flex--top {
+  justify-content: flex-start;
+}
+.grid--type__content .grid--type__item__content__number.error {
+  color: #FF2C60;
+}
+.grid--type__content .grid--type__item__content__number.error > * {
+  color: inherit !important;
+}
+.grid--type__content .grid--type__item__content__number .number {
+  font-weight: 800;
+  font-size: 3.4rem;
+}
+.grid--type__content .grid--type__item__content__number .state {
+  color: #5F7096;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: -1px;
+}
+.grid--type__content .grid--type__item__content__number--header {
+  border-radius: 0.8rem;
+  background-color: #F2754B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem;
+  width: 100%;
+  color: #ffffff;
+  font-size: 1.6rem;
+}
+.grid--type__content .grid--type__item__content__number--list {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-around;
+}
+.grid--type__content .grid--type__item__content__number--list li {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+.grid--type__content .grid--type__item__content__number--list li .number {
+  font-size: 3.4rem;
+  font-weight: 800;
+}
+.grid--type__content .grid--type__item__content__number--list li.error {
+  color: #FF2C60;
+}
+.grid--type__content .grid--type__item__content__number--list li.error > * {
+  color: inherit !important;
+}
+
+.map--type__content {
+  display: flex;
+  flex-direction: column;
+  height: inherit;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+.map--type__content::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: 5px solid #fff;
+  opacity: 0.2;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+}
+.map--type__content .map--type__item {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  padding-inline: 4.4rem;
+}
+.map--type__content .map--type__item:nth-child(1) {
+  flex: 1;
+  background: linear-gradient(180deg, #003478 20%, #002658 80%);
+  padding-block: 4rem;
+}
+.map--type__content .map--type__item:nth-child(2) {
+  height: 20rem;
+  background: linear-gradient(180deg, #0071CE 7%, #0063B4 93%);
+  align-items: center;
+}
+.map--type__content .map--type__item:nth-child(3) {
+  height: 15rem;
+  background: linear-gradient(180deg, #C3D94E 13%, #ABBF3F 87%);
+  align-items: center;
+}
+.map--type__content .map--type__item .number {
+  font-size: 4.4rem;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 3rem;
+  position: relative;
+  height: 11.4rem;
+}
+.title::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  width: 3rem;
+  height: calc(100% - 4rem);
+  border-width: 0 0 0 6px;
+  border-color: #F2754B;
+  border-style: solid;
+}
+.title h2 {
+  font-size: 3.7rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+.title h2 strong {
+  color: #F2754B;
+}
+.title span {
+  font-size: 2rem;
+}
+
+.default--type {
+  display: flex;
+  flex-direction: column;
+}
+.default--type__content {
+  flex: 1;
+  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.default--type__content.row {
+  flex-direction: row;
+}
+.default--type__chart {
+  flex: 1;
+  height: 100%;
+}
+.default--type__table {
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+  flex: 1;
+  position: relative;
+}
+.default--type__table .data-table {
+  width: 100%;
+  height: 100%;
+  table-layout: fixed;
+  color: #161B21;
+}
+.default--type__table .data-table .emphasis {
+  background-color: #FFF8F4;
+  font-weight: 800;
+}
+.default--type__table .data-table .emphasis.strong {
+  background-color: #F2754B;
+  color: #fff;
+}
+.default--type__table .data-table tr > * {
+  border: 1px solid #E7E7E7;
+  vertical-align: middle;
+  text-align: center;
+  padding-block: 1.2rem;
+}
+.default--type__table .data-table.nonePadding tr > * {
+  padding-block: 0.5rem;
+}
+.default--type__table .data-table thead {
+  position: sticky;
+  top: 1px;
+}
+.default--type__table .data-table thead th {
+  font-weight: 600;
+  font-size: 1.5rem;
+  padding-block: 1.6rem;
+  background-color: #F8F7F5;
+  position: relative;
+}
+.default--type__table .data-table thead th::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 10px;
+  top: -2px;
+  left: 0;
+  border-top: 1px solid #DDDDDD;
+  background-color: #F8F7F5;
+  z-index: 10;
+}
+.default--type__table .data-table thead th.emphasis::before {
+  background-color: #FFF8F4;
+}
+.default--type__table .data-table thead th .legend-icon {
+  display: inline-block;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+}
+.default--type__table .data-table thead th .legend-icon.police {
+  background-color: #003478;
+}
+.default--type__table .data-table thead th .legend-icon.keco {
+  background-color: #C3D94E;
+}
+.default--type__table .data-table thead th .legend-icon.ex {
+  background-color: #0071CE;
+}
+.default--type__table .data-table tbody tr > * {
+  border-top: 0;
+}
+.default--type__table .data-table tfoot {
+  position: sticky;
+  bottom: 0;
+}
+
+/* RegionalUninsuredDetections 컴포넌트의 테이블 스크롤바 숨기기 */
+.default--type__table {
+  /* Firefox */
+  scrollbar-width: none;
+  /* IE, Edge */
+  -ms-overflow-style: none;
+}
+
+/* Chrome, Safari, Opera 등 Webkit 기반 브라우저 */
+.default--type__table::-webkit-scrollbar {
+  display: none;
+}
+
+.dark--theme--type {
+  height: inherit;
+  display: flex;
+  flex-direction: column;
+}
+.dark--theme--type__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: #161B21;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.dark--theme--type__content .dark--theme--chart {
+  flex: 1;
+  height: 100%;
+}
+.dark--theme--type--title {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  padding: 3rem 5rem 0;
+}
+.dark--theme--type--title .month--title {
+  font-size: 8.4rem;
+  opacity: 0.53;
+  color: #ffffff;
+}
+.dark--theme--type--title .sub--title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dark--theme--type--title .sub--title .number {
+  font-size: 4.4rem;
+  line-height: 4.4rem;
+  color: #ffffff;
+}
+.dark--theme--type--title .sub--title .number em {
+  font-size: 3rem;
+  line-height: 3rem;
+  margin-left: 5px;
+}
+.dark--theme--type--title .sub--title .number + span {
+  display: block;
+  padding-block: 0.8rem;
+  font-size: 2.4rem;
+  line-height: 2.4rem;
+}
+.dark--theme--type--title .sub--title .increase {
+  color: #FF2C60;
+}
+.dark--theme--type--title .sub--title .decrease {
+  color: #7AC3FF;
+}
+
+.sub--slide {
+  flex: 1;
+  margin: 0;
+  max-width: 588px;
+  overflow: hidden;
+}
+.sub--slide swiper-slide {
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/*
+Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
+https://github.com/orioncactus/pretendard
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+*/
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 900;
+  font-display: swap;
+  src: local("Pretendard Black"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Black.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Black.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 800;
+  font-display: swap;
+  src: local("Pretendard ExtraBold"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-ExtraBold.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-ExtraBold.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 700;
+  font-display: swap;
+  src: local("Pretendard Bold"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Bold.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Bold.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 600;
+  font-display: swap;
+  src: local("Pretendard SemiBold"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-SemiBold.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-SemiBold.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 500;
+  font-display: swap;
+  src: local("Pretendard Medium"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Medium.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Medium.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 400;
+  font-display: swap;
+  src: local("Pretendard Regular"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Regular.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Regular.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 300;
+  font-display: swap;
+  src: local("Pretendard Light"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Light.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Light.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 200;
+  font-display: swap;
+  src: local("Pretendard ExtraLight"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-ExtraLight.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-ExtraLight.subset.woff) format("woff");
+}
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 100;
+  font-display: swap;
+  src: local("Pretendard Thin"), url(../../fonts/pretendard/woff2-subset/woff2-subset/Pretendard-Thin.subset.woff2) format("woff2"), url(../../fonts/pretendard/woff-subset/woff-subset/Pretendard-Thin.subset.woff) format("woff");
+}
+#app {
+  height: 100%;
+}
+
+html {
+  font-size: 62.5%;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -ms-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "Pretendard", sans-serif;
+  font-size: 1.6rem;
+  color: cls("gray-900");
+  line-height: 1.125;
+  background-color: cls("white");
+  scrollbar-width: 0.6rem;
+  scrollbar-color: #000;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1px;
+}
+@media (max-width: 769px) {
+  body {
+    font-size: 1.5rem;
+  }
+}
+
+body, html {
+  height: 100%;
+}
+
+caption {
+  overflow: hidden;
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
+  clip-path: circle(0);
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.number {
+  letter-spacing: -3px;
+  text-box: trim-both cap alphabetic;
+}
+
+.svg--wrapper svg {
+  width: 100%;
+  height: 100%;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.render--error {
+  font-size: 2rem;
+  font-weight: 500;
+  position: absolute;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+}
+
+.mySwiper {
+  width: 100%;
+  height: calc(100% - 10rem);
+  overflow: hidden;
+}
+
+.dashboard--item {
+  display: grid;
+  grid-template-columns: repeat(var(--index, 3), 1fr);
+  gap: 3rem;
+  padding: 4.4rem;
+  height: 100%;
+  transform: translateZ(0);
+  background-color: #fff;
+}
+
+.box--item {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+}
+
+.no-swiping {
+  width: 100%;
+  height: calc(100% - 100px);
+}
+
+div.swiper-button-prev,
+div.swiper-button-next {
+  opacity: 0 !important;
+}
+
+/* 재생(#play-icon), 정지(#pause-icon) 버튼의 공통 스타일 */
+#play-icon,
+#pause-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* 완벽한 원 모양 */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* 은은한 테두리 */
+  background-color: rgba(255, 255, 255, 0.1); /* 반투명 배경 */
+  cursor: pointer;
+  position: relative; /* 아이콘을 내부에 위치시키기 위한 기준점 */
+  transition: all 0.3s ease;
+  /* 유리 효과 (Glassmorphism) */
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  text-indent: -9999em;
+}
+
+/* --- 아이콘 모양 그리기 --- */
+/* ⏸️ 정지 아이콘 (두 개의 세로 막대) */
+#pause-icon::before,
+#pause-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 16px;
+  background-color: #0063B4;
+  border-radius: 2px;
+}
+
+#pause-icon::before {
+  left: 14px; /* 왼쪽 막대 위치 */
+}
+
+#pause-icon::after {
+  right: 14px; /* 오른쪽 막대 위치 */
+}
+
+/* ▶️ 재생 아이콘 (삼각형) */
+#play-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 55%; /* 살짝 오른쪽으로 치우쳐서 정중앙처럼 보이게 함 */
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  /* 삼각형 모양 만들기 (border 트릭) */
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+  border-left: 15px solid #0063B4;
+}
+
+#header {
+  width: 100%;
+  height: 10rem;
+  background-color: #161B21;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+}
+#header h1 {
+  color: #ffffff;
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+#header #date {
+  color: #ffffff;
+  font-size: 3.6rem;
+  font-style: normal;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,26 @@
+@use './variables' as *;
+
+// 기본 폰트 사이즈 설정
+$base-font-size-pc: 10;
+$base-font-size-mobile: 14;
+$mobile-breakpoint: 769px;
+
+// 반응형 rem 함수
+@function rem($px, $context: 'pc') {
+  @if $context == 'mobile' {
+    @return calc($px / $base-font-size-mobile) * 1rem;
+  } @else {
+    @return calc($px / $base-font-size-pc) * 1rem;
+  }
+}
+
+@function clr($color-name) {
+  @return map-get($colors, $color-name);
+}
+
+// .button-primary {
+//   background-color: clr('primary-500'); // #F2754B
+//   color: clr('white');                 // #ffffff
+//   border: 1px solid clr('gray-300');    // #E7E7E7
+// }
+

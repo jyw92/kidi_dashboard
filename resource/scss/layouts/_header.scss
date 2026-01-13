@@ -1,0 +1,25 @@
+@use '../abstracts/' as *;
+
+#header{
+  width:100%;
+  height:rem(100);
+  background-color:clr('gray-900');
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:rem(30);
+  h1{
+    color:clr('white');
+    font-size: rem(40);
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: -1px; 
+  }
+  #date{
+    color: clr('white');
+    font-size: rem(36);
+    font-style: normal;
+    font-weight: 300;
+    letter-spacing: 2px;
+  }
+}

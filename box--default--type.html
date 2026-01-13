@@ -1,0 +1,191 @@
+<div class="title">
+	<h2><strong>4주차</strong> 운행정보 직접 현황 </h2>
+	<span>2025.06.27 11:01 기준 &#40;단위: 건&#41;</span>
+</div>
+<div class="default--type__content">
+	<div class="default--type__chart" id="defaultChart01"></div>
+	<div class="default--type__table">
+		<table class="data-table">
+			<caption>일자별 단속 현황</caption>
+			<thead>
+				<tr>
+					<th>날짜</th>
+					<th>
+						<div class="flex-center"><span class="legend-icon police"></span>경찰청</div>
+					</th>
+					<th>
+						<div class="flex-center"><span class="legend-icon keco"></span>한국환경공단</div>
+					</th>
+					<th>
+						<div class="flex-center"><span class="legend-icon ex"></span>한국도로공사</div>
+					</th>
+					<th class="emphasis">합계</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<th>06.21</th>
+					<td>294</td>
+					<td>192</td>
+					<td>315</td>
+					<td class="emphasis">507</td>
+				</tr>
+				<tr>
+					<th>06.22</th>
+					<td>243</td>
+					<td>137</td>
+					<td>315</td>
+					<td class="emphasis">452</td>
+				</tr>
+				<tr>
+					<th>06.23</th>
+					<td>160</td>
+					<td>118</td>
+					<td>185</td>
+					<td class="emphasis">303</td>
+				</tr>
+				<tr>
+					<th>06.24</th>
+					<td>225</td>
+					<td>205</td>
+					<td>299</td>
+					<td class="emphasis">504</td>
+				</tr>
+				<tr>
+					<th>06.25</th>
+					<td>174</td>
+					<td>134</td>
+					<td>215</td>
+					<td class="emphasis">349</td>
+				</tr>
+				<tr>
+					<th>06.26</th>
+					<td>102</td>
+					<td>62</td>
+					<td>120</td>
+					<td class="emphasis">182</td>
+				</tr>
+				<tr>
+					<th>06.27</th>
+					<td>89</td>
+					<td>66</td>
+					<td>870</td>
+					<td class="emphasis">621</td>
+				</tr>
+			</tbody>
+			<tfoot>
+				<tr>
+					<th class="emphasis">합계</th>
+					<td class="emphasis">8,921</td>
+					<td class="emphasis">7,834</td>
+					<td class="emphasis">1,539</td>
+					<td class="emphasis strong">9,488</td>
+				</tr>
+			</tfoot>
+		</table>
+	</div>
+</div>
+
+
+
+
+<script>
+	// 3. ECharts 인스턴스 초기화
+	var myChart = echarts.init(document.getElementById('defaultChart01'));
+
+	// 4. 차트 옵션 설정
+	var option = {
+		// title: {
+		//     text: '일자별 단속 현황',
+		//     left: 'center'
+		// },
+		tooltip: {
+			trigger: 'axis',
+			axisPointer: {
+				type: 'cross',
+				crossStyle: {
+					color: '#999'
+				}
+			}
+		},
+		grid: {
+			top: '10%',
+			left: '3%',     // 차트 컨테이너의 왼쪽에서 grid 영역까지의 여백
+			right: '4%',    // 오른쪽 여백
+			bottom: '10%',   // 아래쪽 여백 (이 값을 조절하여 여백 크기 변경)
+			containLabel: true // x, y축의 라벨이 잘리지 않도록 여백을 자동으로 조절
+		},
+		// legend: {
+		//     data: ['경찰청', '한국환경공단', '한국도로공사'],
+		//     top: 'bottom'
+		// },
+		xAxis: [
+			{
+				type: 'category',
+				data: ['06.21', '06.22', '06.23', '06.24', '06.25', '06.26', '06.27'],
+				axisPointer: {
+					type: 'shadow'
+				}
+			}
+		],
+		yAxis: [
+			{
+				type: 'value',
+				// name: '건수',
+				min: 0,
+				// axisLabel: {
+				//     formatter: '{value} 건'
+				// }
+			}
+		],
+		series: [
+			{
+				name: '경찰청',
+				type: 'bar',
+				tooltip: {
+					valueFormatter: function (value) {
+						return value + ' 건';
+					}
+				},
+				data: [294, 243, 160, 225, 174, 102, 89],
+				itemStyle: {
+					color: '#2f4554',
+					// --- 이 부분을 추가했습니다 ---
+					borderRadius: [20, 20, 0, 0]
+				}
+			},
+			{
+				name: '한국환경공단',
+				type: 'bar',
+				tooltip: {
+					valueFormatter: function (value) {
+						return value + ' 건';
+					}
+				},
+				data: [192, 137, 118, 205, 134, 62, 66],
+				itemStyle: {
+					color: '#91cc75',
+					// --- 이 부분을 추가했습니다 ---
+					borderRadius: [20, 20, 0, 0]
+				}
+			},
+			{
+				name: '한국도로공사',
+				type: 'line',
+				smooth: true,
+				tooltip: {
+					valueFormatter: function (value) {
+						return value + ' 건';
+					}
+				},
+				data: [315, 315, 185, 299, 215, 120, 870],
+				itemStyle: {
+					color: '#5470c6'
+				}
+			}
+		]
+	};
+
+	// 5. 설정한 옵션으로 차트 생성
+	myChart.setOption(option);
+</script>

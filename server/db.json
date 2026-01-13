@@ -1,0 +1,268 @@
+{
+  "transmissionStatus": {
+    "description": "운행정보 송수신 현황",
+    "lastUpdated": "2025.06.27 11:01",
+    "unit": "건",
+    "data": [
+      {
+        "label": "장기미가입차량<br>송신",
+        "agencies": [
+          {"id": "police", "name": "경찰청", "value": 411102, "status": "정상"},
+          {"id": "expressway", "name": "한국도로공사", "value": 781102, "status": "정상"}
+        ]
+      },
+      {
+        "label": "무보험운행정보<br>수신",
+        "agencies": [
+          {"id": "police", "name": "경찰청", "value": 8234, "status": "정상"},
+          {"id": "expressway", "name": "한국도로공사", "value": 17321, "status": "오류"}
+        ]
+      },
+      {
+        "label": "배출가스단속정보<br>수신",
+        "agencies": [
+          {"id": "police", "name": "경찰청", "value": 24231, "status": "정상"},
+          {"id": "expressway", "name": "한국도로공사", "value": 24231, "status": "정상"},
+          {"id": "environment", "name": "한국환경공단", "value": 24231, "status": "정상"}
+        ]
+      }
+    ]
+  },
+  "uninsuredJuneStats": {
+    "description": "n월 무보험운행정보 현황",
+    "lastUpdated": "2025-06-27",
+    "month": "6월",
+    "unit": "건",
+    "data": [
+      {"id": "police", "name": "경찰청", "value": 14231},
+      {"id": "expressway", "name": "한국도로공사", "value": 30031},
+      {"id": "environment", "name": "한국환경공단", "value": 45231}
+    ]
+  },
+  "weeklyCollectionTrend": {
+    "description": "n주차 운행정보 집적 현황",
+    "lastUpdated": "2025-06-21 ~ 2025-06-27",
+    "week": "4주차",
+    "unit": "건",
+    "data": [
+      {"date": "2025-06-21", "police": 254, "expressway": 192, "environment": 315, "total": 507},
+      {"date": "2025-06-22", "police": 243, "expressway": 137, "environment": 315, "total": 695},
+      {"date": "2025-06-23", "police": 180, "expressway": 118, "environment": 185, "total": 483},
+      {"date": "2025-06-24", "police": 225, "expressway": 205, "environment": 299, "total": 504},
+      {"date": "2025-06-25", "police": 174, "expressway": 134, "environment": 215, "total": 349},
+      {"date": "2025-06-26", "police": 102, "expressway": 62, "environment": 120, "total": 182},
+      {"date": "2025-06-27", "police": 89, "expressway": 66, "environment": 90, "total": 155}
+    ]
+  },
+  "insuranceReceptionStatus": {
+    "description": "보험사별 자료 접수현황",
+    "lastUpdated": "2025.06.27 11:01",
+    "unit": "보험사 수",
+    "data": [
+      {
+        "label": "계 약",
+        "cards": [
+          {
+            "label": "계약",
+            "stats": [
+              {"name": "수신", "value": 12},
+              {"name": "정상", "value": 12},
+              {"name": "오류", "value": 0}
+            ]
+          },
+          {
+            "label": "계약이력",
+            "stats": [
+              {"name": "수신", "value": 12},
+              {"name": "정상", "value": 12},
+              {"name": "오류", "value": 0}
+            ]
+          }
+        ]
+      },
+      {
+        "label": "미 가 입",
+        "cards": [
+          {
+            "label": "미가입",
+            "stats": [
+              {"name": "수신", "value": 12},
+              {"name": "정상", "value": 10},
+              {"name": "오류", "value": 2, "status": "오류"}
+            ]
+          }
+        ]
+      },
+      {
+        "label": "분 담 금",
+        "cards": [
+          {
+            "label": "월마감책임계약",
+            "stats": [
+              {"name": "수신", "value": 12},
+              {"name": "정상", "value": 12},
+              {"name": "오류", "value": 0}
+            ]
+          },
+          {
+            "label": "분담금징수실적통계",
+            "stats": [
+              {"name": "수신", "value": 12},
+              {"name": "정상", "value": 12},
+              {"name": "오류", "value": 0}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "unsubscribedStatsMA": [
+    {
+      "description": "미가입자료(MA) 현황",
+      "lastUpdated": "2025-06-27",
+      "month": "6월",
+      "total": 60174,
+      "change": 282,
+      "changeType": "increase",
+      "unit": "건",
+      "data": [
+        {
+          "label": "1회차",
+          "count": 78921
+        },
+        {
+          "label": "2회차",
+          "count": 45678
+        },
+        {
+          "label": "3회차",
+          "count": 91234
+        }
+      ]
+    },
+    {
+      "description": "미가입차량보험갱신자료(MB)",
+      "lastUpdated": "2025-06-27",
+      "month": "6월",
+      "total": 60174,
+      "change": 282,
+      "changeType": "increase",
+      "unit": "건",
+      "data": [
+        {
+          "label": "1회차",
+          "count": 34512
+        },
+        {
+          "label": "2회차",
+          "count": 87654
+        },
+        {
+          "label": "3회차",
+          "count": 23490
+        },
+        {
+          "label": "4회차",
+          "count": 2490
+        }
+      ]
+    },
+    {
+      "description": "과태료최고한도자료(MC)",
+      "lastUpdated": "2025-06-27",
+      "month": "6월",
+      "total": 60174,
+      "change": 282,
+      "changeType": "increase",
+      "unit": "건",
+      "data": [
+        {
+          "label": "1회차",
+          "count": 56789
+        },
+        {
+          "label": "2회차",
+          "count": 10987
+        },
+        {
+          "label": "3회차",
+          "count": 98765
+        }
+      ]
+    },
+    {
+      "description": "장기미가입자료(MD)",
+      "lastUpdated": "2025-06-27",
+      "month": "6월",
+      "total": 60174,
+      "change": 282,
+      "changeType": "increase",
+      "unit": "건",
+      "data": [
+        {
+          "label": "1회차",
+          "count": 43210
+        },
+        {
+          "label": "2회차",
+          "count": 67890
+        },
+        {
+          "label": "3회차",
+          "count": 12345
+        }
+      ]
+    }
+  ],
+  "uninsuredStatsMF": {
+    "description": "무보험운행자료(MF) 현황",
+    "lastUpdated": "2025-06-27",
+    "total": 23243,
+    "change": 282,
+    "changeType": "decrease",
+    "unit": "건",
+    "data": [
+      {"id": "police", "name": "경찰청", "value": 24000, "color": "#2a5caa"},
+      {"id": "expressway", "name": "도로공사", "value": 59900, "color": "#0084ff"},
+      {"id": "environment", "name": "환경공단", "value": 60174, "color": "#91cc75"}
+    ]
+  },
+  "yearlyUninsuredTrend": {
+    "description": "연간 무보험운행정보 집적 현황 ",
+    "lastUpdated": "2025-06-27",
+    "unit": "건",
+    "data": [
+      {"date": "2025-01", "police": 294, "environment": 192, "expressway": 315, "total": 507},
+      {"date": "2025-02", "police": 243, "environment": 137, "expressway": 315, "total": 452},
+      {"date": "2025-03", "police": 160, "environment": 118, "expressway": 185, "total": 303},
+      {"date": "2025-04", "police": 225, "environment": 205, "expressway": 299, "total": 504},
+      {"date": "2025-05", "police": 174, "environment": 134, "expressway": 215, "total": 349},
+      {"date": "2025-06", "police": 102, "environment": 62, "expressway": 120, "total": 182},
+      {"date": "2025-07", "police": 89, "environment": 66, "expressway": 870, "total": 621}
+    ]
+  },
+  "regionalUninsuredDetections": {
+    "description": "지자체별 무보험운행 적발 현황",
+    "lastUpdated": "2025-06-27",
+    "unit": "건",
+    "data": [
+      {"region": "서울", "police": 294, "environment": 192, "expressway": 315, "total": 801},
+      {"region": "부산", "police": 243, "environment": 137, "expressway": 315, "total": 695},
+      {"region": "대구", "police": 180, "environment": 118, "expressway": 185, "total": 483},
+      {"region": "인천", "police": 225, "environment": 205, "expressway": 299, "total": 729},
+      {"region": "광주", "police": 174, "environment": 134, "expressway": 215, "total": 523},
+      {"region": "대전", "police": 102, "environment": 62, "expressway": 120, "total": 284},
+      {"region": "울산", "police": 89, "environment": 66, "expressway": 90, "total": 245},
+      {"region": "세종", "police": 24, "environment": 17, "expressway": 29, "total": 70},
+      {"region": "경기", "police": 727, "environment": 513, "expressway": 870, "total": 2110},
+      {"region": "강원", "police": 95, "environment": 52, "expressway": 102, "total": 249},
+      {"region": "충북", "police": 178, "environment": 117, "expressway": 248, "total": 543},
+      {"region": "충남", "police": 304, "environment": 188, "expressway": 433, "total": 925},
+      {"region": "전북", "police": 224, "environment": 228, "expressway": 292, "total": 744},
+      {"region": "전남", "police": 281, "environment": 177, "expressway": 311, "total": 769},
+      {"region": "경북", "police": 347, "environment": 156, "expressway": 457, "total": 960},
+      {"region": "경남", "police": 338, "environment": 244, "expressway": 471, "total": 1053},
+      {"region": "제주", "police": 46, "environment": 66, "expressway": 109, "total": 221}
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+@use '../abstracts/' as *;
+
+.grid--type__content{
+  display:grid;
+  gap:rem(30);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  height:inherit;
+  .grid--type__item{
+    display: flex;
+    flex-direction: column;
+    gap: rem(30);
+    height:inherit;
+    &__title{
+      @include flexCenter();
+      border-radius: rem(20);
+      background: linear-gradient(90deg, clr('gray-900') 0%, clr('gray-800') 100%);
+      height:rem(80);
+      color:clr('white');
+      text-align: center;
+      font-size:rem(20);
+      font-weight:700;
+      text-transform: capitalize;
+      line-height:rem(24);
+    }
+    &__content{
+      flex:1;
+      display:grid;
+      grid-template-columns:1fr;
+      grid-template-rows:repeat(var(--index, 3), 1fr);
+      gap: rem(30);
+      &__number{
+        @include flex-center-column;
+        background-color:clr('gray-200');
+        border-radius:rem(20);
+        gap:rem(10);
+        &.flex--top{
+          justify-content: flex-start;
+        }
+        &.error{
+          color:clr('error');
+          & > *{
+            color:inherit !important;
+          }
+        }
+        .number{
+          font-weight: 800;
+          font-size:rem(34);
+        }
+        .state{
+          color: clr('blue-gray-500');
+          font-size: rem(18);
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: -1px;
+        }
+
+        &--header{
+          border-radius: rem(8);
+          background-color: clr('primary');
+          @include flexCenter();
+          padding:rem(8);
+          width:100%;
+          color:clr('white');
+          font-size: rem(16);
+        }
+        &--list{
+          display: flex;
+          flex-direction: column;
+          flex:1;
+          justify-content: space-around;
+          li{
+            display: flex;
+            flex-direction: column;
+            gap: rem(10);
+            align-items: center;
+            .number{
+              font-size: rem(34);
+              font-weight: 800;
+            }
+            &.error{
+              color:clr('error');
+              & > *{
+                color:inherit !important;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

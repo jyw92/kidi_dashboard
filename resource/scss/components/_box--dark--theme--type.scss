@@ -1,0 +1,71 @@
+
+@use '../abstracts/' as *;
+
+.dark--theme--type{
+  height:inherit;
+  display: flex;
+  flex-direction: column;
+  &__content{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+    background-color:clr('gray-900');
+    border-radius: 20px;
+    overflow: hidden;
+    .dark--theme--chart{
+      flex:1;
+      height:100%;
+    }
+  }
+  &--title{
+    display: flex;
+    gap: rem(30);
+    align-items: center;
+    padding:rem(30) rem(50) 0;
+    .month--title{
+      font-size: rem(84);
+      opacity: 0.53;
+      color: clr('white');
+    }
+    .sub--title{
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      .number{
+        font-size: rem(44);
+        line-height: rem(44);
+        color:clr('white');
+        em{
+          font-size: rem(30);
+          line-height: rem(30);
+          margin-left: 5px;
+        }
+        &+span{
+          display: block;
+          padding-block: rem(8);
+          font-size: rem(24);
+          line-height: rem(24);
+        }
+      }
+      .increase{
+        color: clr('error');
+      }
+      .decrease{
+        color: clr('blue-300');
+      }
+    }
+  }
+}
+
+
+.sub--slide{
+  flex:1;
+  margin:0;
+  max-width:588px;
+  overflow: hidden;
+  swiper-slide{
+    gap:rem(30);
+    display: flex;
+    flex-direction: column;
+  }
+}

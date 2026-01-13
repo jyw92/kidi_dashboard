@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "sass resource/scss:resource/css --watch",
+    "build": "sass resource/scss:resource/build --style=compressed --no-source-map"
+  },
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.3",
+    "sass": "^1.89.2"
+  }
+}

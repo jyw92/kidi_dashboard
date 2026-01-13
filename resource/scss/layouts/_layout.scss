@@ -1,0 +1,98 @@
+@use '../abstracts/' as *;
+
+
+
+.mySwiper{
+  width: 100%;
+  height:calc(100% - rem(100));
+  overflow: hidden;
+}
+.dashboard--item{
+  display:grid;
+  grid-template-columns: repeat(var(--index, 3), 1fr);
+  gap:rem(30);
+  padding:rem(44);
+  height:100%;
+  transform: translateZ(0);
+  background-color: #fff;
+  
+}
+.box--item{
+  // border:1px solid red;
+  height:100%;
+  display:flex;
+  flex-direction: column;
+  gap:rem(30);
+  // border: 1px solid red;
+  position: relative;
+}
+.no-swiping {
+    width: 100%;
+    height: calc(100% - 100px);
+}
+
+
+div.swiper-button-prev,
+div.swiper-button-next{
+	opacity: 0 !important;
+}
+
+/* 재생(#play-icon), 정지(#pause-icon) 버튼의 공통 스타일 */
+#play-icon,
+#pause-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%; /* 완벽한 원 모양 */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* 은은한 테두리 */
+  background-color: rgba(255, 255, 255, 0.1); /* 반투명 배경 */
+  cursor: pointer;
+  position: relative; /* 아이콘을 내부에 위치시키기 위한 기준점 */
+  transition: all 0.3s ease;
+  
+  /* 유리 효과 (Glassmorphism) */
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  text-indent: -9999em;
+}
+
+
+
+/* --- 아이콘 모양 그리기 --- */
+
+/* ⏸️ 정지 아이콘 (두 개의 세로 막대) */
+#pause-icon::before,
+#pause-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 16px;
+  background-color: #0063B4;
+  border-radius: 2px;
+}
+
+#pause-icon::before {
+  left: 14px; /* 왼쪽 막대 위치 */
+}
+
+#pause-icon::after {
+  right: 14px; /* 오른쪽 막대 위치 */
+}
+
+/* ▶️ 재생 아이콘 (삼각형) */
+#play-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 55%; /* 살짝 오른쪽으로 치우쳐서 정중앙처럼 보이게 함 */
+  transform: translate(-50%, -50%);
+  
+  width: 0;
+  height: 0;
+  
+  /* 삼각형 모양 만들기 (border 트릭) */
+  border-top: 9px solid transparent;
+  border-bottom: 9px solid transparent;
+  border-left: 15px solid #0063B4;
+}
